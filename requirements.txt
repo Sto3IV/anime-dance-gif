@@ -1,0 +1,10 @@
+# Runtime
+numpy>=1.24
+Pillow>=10.0
+PyAudioWPatch>=0.2.12    # WASAPI loopback capture; Windows only
+
+# tkinter is part of the standard library, but on some Python builds it is a
+# separate install. Check with:  python -c "import tkinter"
+
+# tools/live_audio_check.py only -- generates test audio, not needed to run
+sounddevice>=0.4

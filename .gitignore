@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# Your GIFs. Not shipped -- see gifs/README.md.
+gifs/*.gif
+gifs/*.png
+
+# Captured feature streams and test artefacts.
+*.npz
+*.png
+!docs/*.png
