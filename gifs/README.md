@@ -8,9 +8,9 @@ Two files, named exactly:
 | `rave.gif`  | a drop is playing or predicted |
 
 They are not included in this repository. The pair the project was built around
-are anime clips from Tenor whose copyright belongs to their creators, and this
-repository is released under the Unlicense — dedicating someone else's work to
-the public domain is not something the author can do. Bring your own.
+are anime clips downloaded from a GIF-sharing site, whose copyright belongs to
+their rights holders — not something this repository can redistribute or
+license. Bring your own; see [../NOTICE.md](../NOTICE.md).
 
 ## What works well
 

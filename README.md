@@ -12,17 +12,13 @@ is a small model of how bigroom / rave tracks are *arranged*, which lets it
 anticipate a drop from the riser that precedes it rather than reacting a beat
 after the fact.
 
-```
-┌─────────────────────────────┐
-│ ⚡ RAVE DROP   128 BPM   ✕ │
-│                             │
-│                             │
-│         the picture         │
-│                             │
-│                             │
-│  ▁▃▅█▆▄▂▁▃▆█▇▅▃▁▂▄▆▇▅▃  │  ← spectrum, composited over the frame
-└─────────────────────────────┘
-```
+<p align="center">
+  <img src="docs/screenshot.png" alt="The dancer mid-drop: the label reads RAVE DROP with the detected tempo, and a Catppuccin-gradient spectrum runs along the bottom of the window" width="374">
+</p>
+
+<sub>The anime character above is not mine — see
+<a href="NOTICE.md">NOTICE.md</a>. The GIFs are not distributed with this
+repository; you supply your own.</sub>
 
 ## Requirements
 
@@ -207,4 +203,9 @@ against a 30 ms target.
 
 ## License
 
-[Unlicense](LICENSE) — public domain. The GIFs you supply are your own affair.
+[MIT](LICENSE) — for the software in this repository.
+
+It does **not** cover the anime artwork visible in the screenshot, which came
+from a GIF downloaded from a sharing site and belongs to its rights holders.
+See [NOTICE.md](NOTICE.md). No GIFs are distributed here; whatever you put in
+`gifs/` is your own affair.
