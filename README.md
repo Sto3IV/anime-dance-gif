@@ -14,13 +14,13 @@ after the fact.
 
 ```
 ┌─────────────────────────────┐
-│ ⚡ RAVE DROP   128 BPM    ✕ │
+│ ⚡ RAVE DROP   128 BPM   ✕ │
 │                             │
 │                             │
 │         the picture         │
 │                             │
 │                             │
-│  ▁▃▅█▆▄▂▁▃▆█▇▅▃▁▂▄▆▇▅▃▁▂▄▃  │  ← spectrum, composited over the frame
+│  ▁▃▅█▆▄▂▁▃▆█▇▅▃▁▂▄▆▇▅▃  │  ← spectrum, composited over the frame
 └─────────────────────────────┘
 ```
 
